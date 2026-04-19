@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TaskFlow Pro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- LANDING PAGE -->
+<div id="landing" class="center">
+  <h1>🚀 TaskFlow Pro</h1>
+  <p>Organize your life like a pro</p>
+  <button onclick="enterApp()">Get Started</button>
+</div>
+
+<!-- APP -->
+<div id="app" class="hidden">
+  <header>
+    <h2>📋 Dashboard</h2>
+    <button onclick="showForm()">+ Add Task</button>
+  </header>
+
+  <!-- FORM MODAL -->
+  <div id="formModal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Add Task</h3>
+      <input id="taskInput" placeholder="Task title">
+      <input type="datetime-local" id="taskDate">
+      <button onclick="addTask()">Save</button>
+      <button onclick="closeForm()">Cancel</button>
+    </div>
+  </div>
+
+  <!-- TASKS -->
+  <div id="taskContainer"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
